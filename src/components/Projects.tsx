@@ -185,14 +185,14 @@ const projectDetailsMap: Record<number, CaseStudyDetails> = {
   },
   16: {
     metrics: [
-      { label: 'CONTAINERS', value: 'Docker' },
-      { label: 'API LATENCY', value: '<50ms' },
-      { label: 'DB SHARDS', value: 'Relational' },
+      { label: 'RESULT', value: '1st Prize' },
+      { label: 'FORECASTING', value: 'Prophet' },
+      { label: 'STOCK POLICY', value: 'FEFO' },
     ],
-    before: 'Scattered healthcare services running on localized server scripts.',
-    after: 'Decoupled dockerized medical backend with production APIs and databases.',
-    broken: 'Deploying secure clinical telemetry data scripts requires massive configuration overhead.',
-    solution: 'Architected dockerized Python backend with relational schema models.'
+    before: 'Expired stock, stock-outs and counterfeit batches handled in separate spreadsheets.',
+    after: 'One dashboard for inventory, forecasts, batch checks and reorder suggestions.',
+    broken: 'Pharmacies lose money to expiry and stock-outs, and have no quick way to check a suspicious batch.',
+    solution: 'Built an event-driven FastAPI backend with FEFO tracking, Prophet forecasts, batch verification and a hash-linked audit ledger. Won First Prize at AxioML Hackathon 2026.',
   },
   17: {
     metrics: [
@@ -218,58 +218,58 @@ const projectDetailsMap: Record<number, CaseStudyDetails> = {
   },
   19: {
     metrics: [
-      { label: 'TEXTS INDEXED', value: '18 Ch / 700 Vs' },
-      { label: 'QUERY SPEED', value: '<350ms' },
-      { label: 'GEMINI ACCURACY', value: '98.5%' },
+      { label: 'EPICS', value: '4' },
+      { label: 'RETRIEVAL', value: 'FAISS' },
+      { label: 'VOICE', value: 'Neural TTS' },
     ],
-    before: 'Browsing scattered PDFs or manual searches across multiple scriptures with slow citation verification.',
-    after: 'Futuristic decoupled digital ashram with RAG guidance engine mapping sacred text telemetry instantly.',
-    broken: 'Traditional spiritual scripture websites are archaic, non-interactive, and lack modular context-based intelligence.',
-    solution: 'Architected a high-fidelity Cosmic Guidance Portal using Vite, React, and Gemini API to model real-time scripture search.'
+    before: 'Scriptures spread across PDFs and sites, with little help reading the Sanskrit.',
+    after: 'One searchable library with streamed translations and audio.',
+    broken: 'Most scripture sites show raw text with no context for the verse being read.',
+    solution: 'Built a Next.js library on a Flask service that retrieves verses with FAISS, streams an LLM explanation and reads it aloud.',
   },
   20: {
     metrics: [
-      { label: 'POLL FREQUENCY', value: '10ms' },
-      { label: 'VECTOR COMPONENT', value: '3D Trajectory' },
-      { label: 'INTEGRATOR ERR', value: '<0.01%' },
+      { label: 'MAP ENGINE', value: 'MapLibre GL' },
+      { label: 'GEO STORE', value: 'PostGIS' },
+      { label: 'COMPARISON', value: 'Two dates' },
     ],
-    before: 'Standard flight simulation environments with high lag and manual parameter recalculation.',
-    after: 'Real-time physical thrust flight trajectory mapping and telemetry visualization dashboard.',
-    broken: 'Aerospace calculation setups are proprietary, run on legacy code, and lack interactive visual outputs.',
-    solution: 'Engineered Python math engine with Runge-Kutta flight integrator models and real-time Streamlit HUD.'
+    before: 'Satellite imagery that needs GIS tools and training to interpret.',
+    after: 'Ask about a place in plain language and compare two dates on the map.',
+    broken: 'Change over time is hard to see for people who do not work with GIS software.',
+    solution: 'Built a React and MapLibre front end on FastAPI and PostGIS, with an LLM turning questions into map queries.',
   },
   21: {
     metrics: [
-      { label: 'EVALUATION LATENCY', value: '1.2s' },
-      { label: 'VECTORS ACCURACY', value: '95%' },
-      { label: 'PROTOTYPE SPECS', value: 'Figma 150-41' },
+      { label: 'PORTALS', value: '4 roles' },
+      { label: 'AT REST', value: 'AES-256-GCM' },
+      { label: 'API + DOMAIN TESTS', value: '31' },
     ],
-    before: 'Static real estate listings, requiring manual market research and spreadsheets.',
-    after: 'Intelligent virtual property assistant with predictive valuation grids and visual search matches.',
-    broken: 'Traditional real estate listings ignore spatial telemetry and historical campus market data.',
-    solution: 'Architected a smart campus webathon recommendation interface combining React, Convex, and Gemini.'
+    before: 'Hostel rules, leave, visitors and billing run on paper and separate tools.',
+    after: 'One portal per role, with a rulebook assistant that answers from the handbook.',
+    broken: 'Campus staff and students lose time to manual approvals and unclear rules.',
+    solution: 'Built a React and FastAPI platform with sentence-transformers retrieval, role checks on every route, encrypted resident data and a hash-chained gate ledger.',
   },
   22: {
     metrics: [
-      { label: 'TRUST SCORES', value: 'Composite' },
-      { label: 'DETECTION LATENCY', value: '45ms' },
-      { label: 'MODEL DRIFT', value: '<2%' },
+      { label: 'TRUST DIMENSIONS', value: '7' },
+      { label: 'DATASET', value: 'UNSW-NB15' },
+      { label: 'EXPLANATIONS', value: 'SHAP' },
     ],
-    before: 'Standard black-box intrusion detection with zero explainability for security alerts.',
-    after: 'Uncertainty-aware threat monitoring HUD showing feature importance values and SHAP analysis.',
-    broken: 'Cybersecurity models fail to provide explainable indicators, leading to false alarms and trust issues.',
-    solution: 'Built Explainable AI (XAI) composite scoring framework with Python backend and React frontend.'
+    before: 'Intrusion detectors judged on accuracy alone.',
+    after: 'One Composite Trust Score covering accuracy, fairness, calibration, uncertainty, robustness and more.',
+    broken: 'Security analysts cannot tell how far to trust a black-box alert.',
+    solution: 'Served Random Forest and Logistic Regression models through FastAPI with SHAP, Fairlearn, MAPIE and DiCE, and a React and TypeScript dashboard.',
   },
   23: {
     metrics: [
-      { label: 'RISK SCORE', value: '76/100' },
-      { label: 'VALIDATION RATE', value: 'Instant' },
-      { label: 'GEOSPATIAL GRID', value: 'MongoDB' },
+      { label: 'SCORES', value: '3 vectors' },
+      { label: 'LLM', value: 'Llama 3.3 70B' },
+      { label: 'EXPORT', value: 'PDF report' },
     ],
-    before: 'Weeks of manual pitch desk research and database lookups to validate business market fit.',
-    after: 'Instant data-backed startup validation dashboard analyzing execution strategies via LLMs.',
-    broken: 'Founders suffer from execution anxiety and lack historical startup datasets to de-risk ideas.',
-    solution: 'Engineered AI startup validation engine combining Python LangChain agent networks and Gemini.'
+    before: 'Startup ideas checked by hand against scattered market research.',
+    after: 'Feasibility, innovation and risk scores with comparable past startups.',
+    broken: 'Founders have little data to test an idea against before committing to it.',
+    solution: 'Built a Next.js app on Express and FastAPI services, with Groq-hosted Llama models and Supabase for data and sign-in.',
   },
   24: {
     metrics: [
@@ -292,19 +292,151 @@ const projectDetailsMap: Record<number, CaseStudyDetails> = {
     after: 'Futuristic hackathon landing page with animated letters and high-contrast glow grids.',
     broken: 'Technical academic events struggle to stand out, failing to grab designer-developer attention.',
     solution: 'Designed "Divs Gone Wild" portal with animated grids and interactive countdown schedules.'
-  }
+  },
+  26: {
+    metrics: [
+      { label: 'INDIAN FOODS', value: '7,700+' },
+      { label: 'MODEL', value: 'R-GCN' },
+      { label: 'CONDITIONS', value: '3' },
+    ],
+    before: 'Generic diet charts that ignore Indian food and the patient\'s condition.',
+    after: 'Plans built from Indian foods under clinical constraints, reviewed by a doctor.',
+    broken: 'Clinical diet planning for diabetes, PCOS and hypertension is slow and rarely fits what people actually eat.',
+    solution: 'Trained a PyTorch R-GCN for nutrition prediction, paired it with PuLP meal optimization, and added Gemini reasoning, Qdrant search and a doctor portal.',
+  },
+  27: {
+    metrics: [
+      { label: 'PAPERS PER MAP', value: 'Up to 25' },
+      { label: 'SOURCES', value: '3+ open APIs' },
+      { label: 'CLIENTS', value: 'Android + Web' },
+    ],
+    before: 'Weeks of reading PDFs to find what a field already knows.',
+    after: 'A map of findings, conflicts and gaps with the source quote behind each claim.',
+    broken: 'Conflicting results stay hidden across papers, and chatbot summaries can invent claims.',
+    solution: 'Built a FastAPI pipeline with a Redis job queue that ranks papers, extracts findings with an LLM and drops anything it cannot trace back to the paper.',
+  },
+  28: {
+    metrics: [
+      { label: 'ATTACKS REJECTED', value: '60 / 60' },
+      { label: 'EDGE MODEL', value: '~7 KB' },
+      { label: 'CAPTURE', value: '4.17 ns' },
+    ],
+    before: 'Fixed-code remotes that anyone can record and replay.',
+    after: 'Cloned transmitters flagged on the ESP32 even when the code is correct.',
+    broken: 'A 433 MHz receiver checks the code, not the device that sent it.',
+    solution: 'Fingerprinted transmitters with 11 timing features and a small PyTorch model. The 60 of 60 result is on held-out presses from one recording session.',
+  },
+  29: {
+    metrics: [
+      { label: 'CONTROL LOOP', value: '1 kHz' },
+      { label: 'CONTROLLER', value: 'ESP32-S3' },
+      { label: 'TWIN', value: 'Three.js' },
+    ],
+    before: 'PID gains tuned by hand around one operating point.',
+    after: 'Gains predicted from the identified plant, with faults and frequency response shown live.',
+    broken: 'Fixed-gain controllers degrade when load, friction or supply voltage changes.',
+    solution: 'Split control and telemetry across the two ESP32-S3 cores and connected them to a FastAPI engine and a 3D digital twin over WebSocket.',
+  },
+  30: {
+    metrics: [
+      { label: 'HR ERROR (MAE)', value: '2.46 BPM' },
+      { label: 'CORRELATION', value: 'r = 0.95' },
+      { label: 'BENCHMARK', value: 'UBFC-rPPG' },
+    ],
+    before: 'Heart-rate checks that need a contact sensor or a clinical monitor.',
+    after: 'Camera and heart-sound estimates fused, with low-quality windows withheld.',
+    broken: 'Camera-only heart-rate estimates break down with motion and poor light.',
+    solution: 'Wrote ESP32-S3 firmware and a Python host for rPPG and acoustic processing. Figures are for the camera pipeline on 10 UBFC-rPPG recordings, 30 s windows.',
+  },
+  31: {
+    metrics: [
+      { label: 'TWIN ACCURACY', value: '97.8%' },
+      { label: 'GLOBAL MODEL', value: '93.6%' },
+      { label: 'EDGE LATENCY', value: '<2 ms' },
+    ],
+    before: 'One population-level model and frequent false alarms for every bed.',
+    after: 'A digital twin per patient, fine-tuned on early admission data.',
+    broken: 'ICU monitors raise many false alarms because they are not adapted to the patient.',
+    solution: 'Combined an analog spike-encoding front end, an ESP32-S3 classifier and a FastAPI fine-tuning pipeline. Figures are the team\'s own, from the project repository.',
+  },
+  32: {
+    metrics: [
+      { label: 'METHODS', value: '15' },
+      { label: 'BACKEND TESTS', value: '253' },
+      { label: 'EXPORT', value: 'LaTeX' },
+    ],
+    before: 'Image transforms studied one at a time in separate notebooks.',
+    after: 'Upload an image, get its equation, and rebuild the image from it.',
+    broken: 'It is hard to compare representations fairly without the same size budget and metrics.',
+    solution: 'Built a FastAPI and NumPy library for encoding, storage and reconstruction, with a Next.js lab on top.',
+  },
+  33: {
+    metrics: [
+      { label: 'FORMAT', value: '9:16 MP4' },
+      { label: 'RENDERER', value: 'Three.js' },
+      { label: 'BUILD STEP', value: 'None' },
+    ],
+    before: 'Code videos made by screen recording and manual editing.',
+    after: 'Typed code reels, timed to synced lyrics and exported from the browser.',
+    broken: 'Syncing typed code to music by hand takes a long time in a video editor.',
+    solution: 'Rendered a 3D editor in Three.js and exported frame by frame with WebCodecs.',
+  },
+  34: {
+    metrics: [
+      { label: 'ANIMATIONS', value: '7' },
+      { label: 'DEPENDENCIES', value: '0' },
+      { label: 'UPLOADS', value: 'None' },
+    ],
+    before: 'ASCII converters that give static text or need a server.',
+    after: 'Animated ASCII from any photo, exported for social posts.',
+    broken: 'Most converters upload the photo and cannot export motion.',
+    solution: 'Wrote the renderer and the GIF and APNG encoders in plain JavaScript, storing only the changed area of each frame.',
+  },
+  35: {
+    metrics: [
+      { label: 'SENSOR', value: '1x INA219' },
+      { label: 'MODEL', value: 'Random Forest' },
+      { label: 'TRANSPORT', value: 'MQTT' },
+    ],
+    before: 'One meter per appliance to see where power goes.',
+    after: 'Active loads identified from a single measurement point.',
+    broken: 'Metering every load separately is costly and awkward to wire.',
+    solution: 'Streamed ESP32 readings over MQTT into InfluxDB and classified them with scikit-learn behind a FastAPI service.',
+  },
+  36: {
+    metrics: [
+      { label: 'MODEL', value: 'Temporal GNN' },
+      { label: 'SIMULATION', value: 'Cascades' },
+      { label: 'VIEW', value: 'Live map' },
+    ],
+    before: 'Overloaded centres noticed only after queues build up.',
+    after: 'Predicted stress spread, with interventions tested in simulation first.',
+    broken: 'Failures at one centre push load onto its neighbours, which is hard to see in tables.',
+    solution: 'Built a graph pipeline, a GNN predictor and a cascade simulator behind FastAPI, with a React map.',
+  },
+  37: {
+    metrics: [
+      { label: 'EXPORT', value: 'Gerber' },
+      { label: 'CANVAS', value: 'HTML5' },
+      { label: 'INSTALL', value: 'None' },
+    ],
+    before: 'Heavy desktop EDA tools for small boards.',
+    after: 'Place parts, route traces and export from a browser tab.',
+    broken: 'Quick board sketches should not need a full EDA install.',
+    solution: 'Built a React and TypeScript canvas editor with snap-to-grid routing and Gerber export.',
+  },
 };
 
-const categories = ['web', 'iot', 'ai-ml', 'design'] as const;
+const categories = ['ai-ml', 'iot', 'web', 'design'] as const;
 const categoryLabels: Record<(typeof categories)[number], string> = {
   web: 'Web Apps',
-  iot: 'IoT & Telemetry',
+  iot: 'IoT & Embedded',
   'ai-ml': 'AI & Machine Learning',
   design: 'Figma Mockups',
 };
 
 const Projects = ({ projects }: ProjectsProps) => {
-  const [filter, setFilter] = useState<(typeof categories)[number]>('web');
+  const [filter, setFilter] = useState<(typeof categories)[number]>('ai-ml');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [visibleCount, setVisibleCount] = useState(6);
 

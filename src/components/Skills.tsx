@@ -10,13 +10,15 @@ import {
   SiDocker, 
   SiFigma, 
   SiPytorch, 
-  SiTensorflow, 
-  SiKeras,
+  SiScikitlearn,
+  SiFastapi,
+  SiKotlin,
+  SiRedis,
   SiOpencv,
   SiArduino,
-  SiSupabase
+  SiEspressif
 } from 'react-icons/si';
-import { FaDraftingCompass, FaWaveSquare, FaEye } from 'react-icons/fa';
+import { FaDraftingCompass, FaWaveSquare, FaProjectDiagram, FaSearch, FaBalanceScale, FaDatabase } from 'react-icons/fa';
 
 export const Skills = () => {
   // Skill items mapped into rows just like Ashwin's stack categories
@@ -30,6 +32,8 @@ export const Skills = () => {
         { name: 'TypeScript', desc: '(strict types)', icon: SiTypescript, iconColor: '#3178C6' },
         { name: 'Python', desc: '(APIs & data)', icon: SiPython, iconColor: '#3776AB' },
         { name: 'C / C++', desc: '(firmware)', icon: SiCplusplus, iconColor: '#00599C' },
+        { name: 'Kotlin', desc: '(Android)', icon: SiKotlin, iconColor: '#7F52FF' },
+        { name: 'SQL', desc: '(queries)', icon: FaDatabase, iconColor: '#38BDF8' },
       ],
     },
     {
@@ -37,9 +41,10 @@ export const Skills = () => {
       label: 'BACKEND & SYSTEMS',
       color: '#D500F9', // Purple
       items: [
+        { name: 'FastAPI', desc: '(model serving)', icon: SiFastapi, iconColor: '#009688' },
         { name: 'React / Next', desc: '(SSR & state)', icon: SiReact, iconColor: '#61DAFB' },
         { name: 'Node.js', desc: '(REST APIs)', icon: SiNodedotjs, iconColor: '#339933' },
-        { name: 'Supabase', desc: '(serverless)', icon: SiSupabase, iconColor: '#3ECF8E' },
+        { name: 'Redis', desc: '(queues & cache)', icon: SiRedis, iconColor: '#DC382D' },
         { name: 'Postgres / Mongo', desc: '(data stores)', icon: SiPostgresql, iconColor: '#4169E1' },
         { name: 'Docker', desc: '(containers)', icon: SiDocker, iconColor: '#2496ED' },
       ],
@@ -49,11 +54,12 @@ export const Skills = () => {
       label: 'AI & COGNITIVE',
       color: '#2979FF', // Blue
       items: [
-        { name: 'Keras', desc: '(neural networks)', icon: SiKeras, iconColor: '#D00000' },
+        { name: 'PyTorch', desc: '(deep learning)', icon: SiPytorch, iconColor: '#EE4C2C' },
+        { name: 'scikit-learn', desc: '(classical ML)', icon: SiScikitlearn, iconColor: '#F7931E' },
+        { name: 'Graph Neural Nets', desc: '(R-GCN)', icon: FaProjectDiagram, iconColor: '#00FFCC' },
+        { name: 'RAG & Retrieval', desc: '(Qdrant, pgvector)', icon: FaSearch, iconColor: '#DC244C' },
+        { name: 'Explainable AI', desc: '(SHAP, MAPIE)', icon: FaBalanceScale, iconColor: '#9C27B0' },
         { name: 'OpenCV', desc: '(computer vision)', icon: SiOpencv, iconColor: '#5C3EE8' },
-        { name: 'YOLO', desc: '(object detection)', icon: FaEye, iconColor: '#00FFCC' },
-        { name: 'PyTorch', desc: '(models/networks)', icon: SiPytorch, iconColor: '#EE4C2C' },
-        { name: 'TensorFlow', desc: '(deep learning)', icon: SiTensorflow, iconColor: '#FF6F00' },
       ],
     },
     {
@@ -71,9 +77,10 @@ export const Skills = () => {
       label: 'ENGINEERING',
       color: '#00E676', // Green
       items: [
+        { name: 'ESP32', desc: '(edge inference)', icon: SiEspressif, iconColor: '#E7352C' },
         { name: 'PCB Design', desc: '(KiCad/Multisim)', icon: SiArduino, iconColor: '#00979D' },
         { name: 'Firmware Dev', desc: '(Keil/Arduino)', icon: SiArduino, iconColor: '#00979D' },
-        { name: 'EM Simulation', desc: '(CST/FEKO)', icon: FaWaveSquare, iconColor: '#E91E63' },
+        { name: 'EM Simulation', desc: '(HFSS/CST)', icon: FaWaveSquare, iconColor: '#E91E63' },
       ],
     },
   ];

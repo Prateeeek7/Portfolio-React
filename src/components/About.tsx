@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import type { Personal, Experience, Education, Project } from '../types';
+import type { Personal, Experience, Education, Certification, Project } from '../types';
 import { Timeline } from './Timeline';
 import { getProjectImage } from '../utils/images';
 
@@ -7,10 +7,11 @@ interface AboutProps {
   personal: Personal;
   experience: Experience[];
   education: Education[];
+  certifications?: Certification[];
   projects?: Project[];
 }
 
-const About = ({ personal: _personal, experience, education, projects = [] }: AboutProps) => {
+const About = ({ personal, experience, education, certifications = [], projects = [] }: AboutProps) => {
   const featuredProjects = projects.filter(p => p.featured).slice(0, 4);
 
   const timelineData = [
@@ -51,11 +52,11 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
       ),
     })),
     {
-      title: "2024 - Project Ingestions",
+      title: "2024 - Present · Projects",
       content: (
         <div className="space-y-4">
           <p className="text-zinc-400 font-tech text-xs sm:text-sm leading-relaxed">
-            Architected and launched full-stack software combining AI agents, REST telemetry, and responsive interfaces.
+            Built and shipped projects across machine learning, embedded systems and the web.
           </p>
           <div className="grid grid-cols-2 gap-3 mt-4">
             {featuredProjects.map((project, idx) => (
@@ -89,7 +90,7 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
             {education[0] ? (
               <>
                 Pursuing <strong>{education[0].degree} in {education[0].field}</strong> at {education[0].institution}. 
-                GPA: {education[0].gpa}/10. Active member in CSI - Design Domain.
+                CGPA: {education[0].gpa}/10. Active member in CSI - Design Domain.
               </>
             ) : (
               "Pursuing higher education while building innovative projects."
@@ -102,7 +103,7 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
             </div>
             <div className="p-3 bg-zinc-950 border border-zinc-800 rounded">
               <span className="text-[9px] font-tech text-zinc-500 block uppercase">ACADEMIC SCORE</span>
-              <span className="text-xs font-tech text-zinc-300">GPA {education[0]?.gpa || "9.2"} / 10</span>
+              <span className="text-xs font-tech text-zinc-300">CGPA {education[0]?.gpa || "9.02"} / 10</span>
             </div>
           </div>
         </div>
@@ -132,10 +133,10 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
             </h2>
             <div className="text-zinc-400 font-tech text-xs sm:text-sm leading-relaxed space-y-4 max-w-2xl">
               <p>
-                Pursuing electrical engineering at VIT while teaching myself the nuances of full-stack design and ML integrations. I believe that digital platforms should be fast, visually rich, and engineered with absolute structural performance.
+                {personal.bio}
               </p>
               <p>
-                My focus lies in building clean frontend environments in React and Next.js, scripting Flask/Node REST servers, and collecting telemetry coordinate tracking or computer vision inputs from microcontrollers and camera models.
+                I also run MMEW3, a 6-member web studio, and I am building Zephyra, a health-tech startup for clinical nutrition.
               </p>
             </div>
           </motion.div>
@@ -159,7 +160,7 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
               },
               {
                 title: 'AI Pipelines',
-                desc: 'Training and optimizing neural networks using PyTorch, Keras, and TensorFlow for edge deployment, computer vision, and real-time inference pipelines.'
+                desc: 'Training models in PyTorch and scikit-learn, explaining them with SHAP and conformal prediction, and building retrieval pipelines with Qdrant, pgvector and LLM APIs.'
               }
             ].map((pillar, idx) => (
               <div 
@@ -190,6 +191,40 @@ const About = ({ personal: _personal, experience, education, projects = [] }: Ab
             <Timeline data={timelineData} />
           </div>
         </div>
+
+        {/* Awards and certifications */}
+        {certifications.length > 0 && (
+          <div className="pt-12 border-t border-zinc-900">
+            <h3 className="text-2xl sm:text-4xl font-serif-display font-extrabold text-white text-center mb-10 tracking-tight">
+              Awards & certifications.
+            </h3>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
+              {certifications.map((cert) => (
+                <div
+                  key={cert.title}
+                  className="p-5 bg-zinc-950 border border-zinc-800/80 rounded-lg hover:border-zinc-700 transition-all flex flex-col gap-2 select-none"
+                >
+                  <span className="text-[9px] font-tech text-cyan-400 tracking-widest uppercase">
+                    {cert.kind} · {cert.year}
+                  </span>
+                  <h4 className="text-xs sm:text-sm font-tech font-bold text-white">{cert.title}</h4>
+                  <p className="text-[10px] sm:text-xs font-tech text-zinc-400">{cert.issuer}</p>
+                  {cert.url && (
+                    <a
+                      href={cert.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Verify ${cert.title}`}
+                      className="mt-auto pt-2 text-[10px] font-tech text-blue-500 hover:text-blue-400 hover:underline pointer-events-auto"
+                    >
+                      VERIFY ↗
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

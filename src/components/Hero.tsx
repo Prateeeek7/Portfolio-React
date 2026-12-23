@@ -81,7 +81,7 @@ const Hero = ({ personal }: HeroProps) => {
               {/* PDF Document Frame */}
               <div className="flex-1 w-full bg-zinc-900 border border-zinc-900 rounded overflow-hidden relative">
                 <iframe
-                  src="/resume.pdf?v=2#toolbar=0&navpanes=0&scrollbar=1"
+                  src="/resume.pdf?v=3#toolbar=0&navpanes=0&scrollbar=1"
                   className="w-full h-full border-0"
                   title="Resume Preview"
                 />
@@ -101,7 +101,7 @@ const Hero = ({ personal }: HeroProps) => {
           <motion.div variants={itemVariants} className="max-w-xl">
             <span className="text-[10px] sm:text-xs font-tech text-zinc-500 tracking-wider uppercase block mb-1">DESIGN PHILOSOPHY</span>
             <p className="text-zinc-400 font-tech text-xs sm:text-sm leading-relaxed border-l-2 border-cyan-400 pl-4 py-1">
-              — Not just building websites - engineering responsive, intelligent, and scalable full-stack hardware integrations.
+              — Applied machine learning, end to end: trained models, the APIs that serve them, and the hardware they run on.
             </p>
           </motion.div>
 
@@ -122,25 +122,24 @@ const Hero = ({ personal }: HeroProps) => {
           >
             <div>
               <span className="text-[9px] font-tech text-zinc-500 tracking-widest block uppercase">CURRENT ROLE</span>
-              <span className="text-xs font-tech text-zinc-300">UI/UX & Web Dev Intern</span>
+              <span className="text-xs font-tech text-zinc-300">Founder & Lead Developer</span>
             </div>
             <div>
               <span className="text-[9px] font-tech text-zinc-500 tracking-widest block uppercase">AFFILIATION</span>
               <span className="text-xs font-tech text-zinc-300">
-                Founder and Lead Developer,{' '}
                 <a
                   href="https://www.mmew3.xyz"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-500 hover:text-blue-400 hover:underline transition-all cursor-pointer pointer-events-auto"
                 >
-                  MMEW3 make me worldwideweb
+                  MMEW3 - Make Me World Wide Web
                 </a>
               </span>
             </div>
             <div className="mt-2">
               <span className="text-[9px] font-tech text-zinc-500 tracking-widest block uppercase">ACADEMICS</span>
-              <span className="text-xs font-tech text-zinc-300">B.Tech ECE at VIT Vellore</span>
+              <span className="text-xs font-tech text-zinc-300">B.Tech ECE at VIT Vellore, CGPA 9.02</span>
             </div>
             <div className="mt-2">
               <span className="text-[9px] font-tech text-zinc-500 tracking-widest block uppercase">GPS LOCATION</span>
@@ -162,7 +161,7 @@ const Hero = ({ personal }: HeroProps) => {
           {/* Action buttons & socials */}
           <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4 pt-2">
             <motion.a
-              href="/resume.pdf?v=2"
+              href="/resume.pdf?v=3"
               download="Pratik_Kumar_Resume.pdf"
               className="px-6 py-2.5 sm:px-8 sm:py-3 bg-white text-black text-xs sm:text-sm font-tech font-bold rounded-full hover:bg-zinc-200 transition-colors inline-flex items-center gap-2 select-none cursor-pointer"
               whileHover={{ scale: 1.05 }}
@@ -235,7 +234,7 @@ const Hero = ({ personal }: HeroProps) => {
             {/* Tags row */}
             <div className="mt-3.5 pt-3.5 border-t border-zinc-900 flex flex-col items-center">
               <div className="text-[10px] font-tech text-zinc-300 text-center tracking-wider leading-relaxed">
-                FULL STACK & AI • VIT VELLORE • FIGMA • REACT • PYTORCH • TENSORFLOW • KERAS
+                AI/ML & FULL STACK • VIT VELLORE • PYTORCH • SCIKIT-LEARN • FASTAPI • REACT • ESP32
               </div>
             </div>
           </div>

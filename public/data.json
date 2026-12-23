@@ -1,11 +1,11 @@
 {
   "personal": {
     "name": "Pratik Kumar",
-    "title": "Full Stack Developer & UI/UX Designer",
+    "title": "AI/ML & Full Stack Developer",
     "email": "pratik2002singh@gmail.com",
-    "phone": "+91-9109-787-343",
+    "phone": "+91 91097 87343",
     "location": "Vellore, Tamil Nadu, India",
-    "bio": "I'm a passionate full-stack developer and designer, currently pursuing my engineering degree while building innovative digital solutions. My journey began with a curiosity about how things work, which led me to explore the fascinating world of technology and design. Through self-learning and hands-on projects, I've developed expertise in web development, AI/ML integration, and UI/UX design."
+    "bio": "Electronics and Communication Engineering undergraduate at VIT Vellore focused on applied machine learning. I build end-to-end AI systems with PyTorch, scikit-learn and LLM pipelines, deployed through FastAPI, along with the web, Android and ESP32 pieces around them."
   },
   "skills": {
     "technical": [
@@ -154,6 +154,330 @@
     ]
   },
   "projects": [
+    {
+      "id": 26,
+      "title": "Zephyra",
+      "category": "ai-ml",
+      "description": "Early-stage health-tech startup: an AI clinical nutrition platform that generates personalized diet plans for Type 2 diabetes, PCOS and hypertension from 7,700+ Indian foods. Combines a PyTorch relational graph neural network (R-GCN) with linear-programming meal optimization, a Gemini-based reasoning engine, Qdrant vector search and a doctor portal for clinical review.",
+      "technologies": [
+        "PyTorch",
+        "FastAPI",
+        "React",
+        "Gemini API",
+        "Qdrant",
+        "PuLP",
+        "PostgreSQL",
+        "Kotlin"
+      ],
+      "image": "/projects/zephyra.jpg",
+      "featured": true,
+      "links": {
+        "demo": "https://www.zephyra.life"
+      }
+    },
+    {
+      "id": 22,
+      "title": "XAI - Trust Lab",
+      "category": "ai-ml",
+      "description": "Trust-scoring framework for intrusion detection models on the UNSW-NB15 dataset. Aggregates 7 dimensions, including accuracy, fairness and robustness, into one Composite Trust Score, with SHAP explanations, Fairlearn audits, MAPIE conformal prediction and DiCE counterfactuals.",
+      "technologies": [
+        "scikit-learn",
+        "SHAP",
+        "Fairlearn",
+        "MAPIE",
+        "DiCE",
+        "FastAPI",
+        "React",
+        "TypeScript"
+      ],
+      "image": "/projects/xai_trust_lab.png",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/XAI-TrustLab"
+      }
+    },
+    {
+      "id": 27,
+      "title": "Ereuna",
+      "category": "ai-ml",
+      "description": "LLM-powered research app that maps findings, conflicts and open gaps across up to 25 papers per topic. Searches OpenAlex, Semantic Scholar and arXiv, extracts findings from full-text papers and checks each one against its source quote. Runs as an Android app and a website on one account.",
+      "technologies": [
+        "FastAPI",
+        "LLM",
+        "sentence-transformers",
+        "pgvector",
+        "PostgreSQL",
+        "Redis",
+        "Kotlin",
+        "Jetpack Compose",
+        "Docker"
+      ],
+      "image": "/projects/ereuna.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/Ereuna"
+      }
+    },
+    {
+      "id": 16,
+      "title": "MED-Estation",
+      "category": "ai-ml",
+      "description": "AI-powered pharmacy inventory platform that won First Prize at the AxioML Hackathon 2026. Covers counterfeit batch checks, expiry-first (FEFO) stock tracking, demand forecasting, reorder suggestions, an exchange network for near-expiry stock and a chatbot grounded in live inventory data.",
+      "technologies": [
+        "FastAPI",
+        "Next.js",
+        "TypeScript",
+        "SQLAlchemy",
+        "Prophet",
+        "scikit-learn",
+        "LangChain",
+        "Groq",
+        "Docker"
+      ],
+      "image": "/projects/med_estation.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/MED-Estation"
+      }
+    },
+    {
+      "id": 28,
+      "title": "PhyAuth-RF",
+      "category": "iot",
+      "description": "Physical-layer authentication for 433 MHz remotes. The decoded code is treated only as a claim: a press is accepted when 11 timing features, captured at 4.17 ns resolution, match the transmitter's fingerprint. The PyTorch model exports to about 7 KB and runs on the ESP32 itself, with a FastAPI and Next.js dashboard.",
+      "technologies": [
+        "ESP32",
+        "C/C++",
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "WebSocket",
+        "Next.js"
+      ],
+      "image": "/projects/phyauth_rf.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/PhyAuth-RF"
+      }
+    },
+    {
+      "id": 29,
+      "title": "EdgeAI Control Lab",
+      "category": "iot",
+      "description": "Adaptive motor-control rig on an ESP32-S3. Identifies the plant from step, chirp and PRBS signals, predicts PID gains with a neural network, watches current, vibration and temperature for faults, and mirrors the motor in a 3D digital twin with live Bode plots.",
+      "technologies": [
+        "ESP32-S3",
+        "C++",
+        "FastAPI",
+        "Neural Networks",
+        "TypeScript",
+        "Three.js",
+        "WebSocket",
+        "SQLite"
+      ],
+      "image": "/projects/edgeai_control_lab.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/EdgeAI-Control-Lab"
+      }
+    },
+    {
+      "id": 30,
+      "title": "SonicVitals",
+      "category": "iot",
+      "description": "Research prototype (not a medical device) that estimates heart rate, respiration rate and RMSSD from an ESP32-S3 node with a camera and a chest microphone. Camera rPPG and heart-sound estimates are fused on a Python host, with a signal-quality gate and a browser workstation.",
+      "technologies": [
+        "ESP32-S3",
+        "PlatformIO",
+        "Python",
+        "rPPG",
+        "Signal Processing",
+        "JavaScript"
+      ],
+      "image": "/projects/sonicvitals.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/SonicVitals"
+      }
+    },
+    {
+      "id": 31,
+      "title": "Neuromorphic ICU Cardiac Monitor",
+      "category": "iot",
+      "description": "Cyber-physical ICU cardiac monitor built by Team BitWizards at the Visualize'26 hackathon, with a manuscript in preparation. An analog front end turns ECG into spike trains, digital potentiometers act as emulated memristive weights on an ESP32-S3, and a per-patient digital twin fine-tunes the global model.",
+      "technologies": [
+        "ESP32-S3",
+        "AD8232",
+        "C++",
+        "Python",
+        "FastAPI",
+        "React",
+        "MIT-BIH"
+      ],
+      "image": "/projects/neuromorphic_icu.jpg",
+      "featured": true,
+      "links": {
+        "github": "https://github.com/Prateeeek7/Analog-Neuromorphic-Cyber-Physical-System-for-Personalised-ICU-Cardiac-Monitoring"
+      }
+    },
+    {
+      "id": 32,
+      "title": "Equation2Image",
+      "category": "web",
+      "description": "Turns an image into a mathematical model and rebuilds the image from that model alone. Offers 15 representation methods including Fourier, wavelet, DCT and SVD, exports equations as LaTeX, and compares methods at equal size budgets. Every number shown comes from a real encode and decode cycle.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "NumPy",
+        "SciPy",
+        "OpenCV",
+        "Plotly"
+      ],
+      "image": "/projects/equation2image.jpg",
+      "featured": true,
+      "links": {
+        "demo": "https://matryx-seven.vercel.app",
+        "github": "https://github.com/Prateeeek7/Matryx"
+      }
+    },
+    {
+      "id": 33,
+      "title": "Glyphcut",
+      "category": "web",
+      "description": "Browser studio for cinematic 9:16 code reels, typed in sync with a song. Renders a 3D editor with depth of field, bloom and a follow camera, pulls synced lyrics, and exports H.264 MP4 with audio through WebCodecs. The whole app is one static page.",
+      "technologies": [
+        "JavaScript",
+        "Three.js",
+        "WebCodecs",
+        "HTML",
+        "CSS"
+      ],
+      "image": "/projects/glyphcut.jpg",
+      "featured": true,
+      "links": {
+        "demo": "https://glyphcut.vercel.app",
+        "github": "https://github.com/Prateeeek7/glyphycut"
+      }
+    },
+    {
+      "id": 21,
+      "title": "Demeure AI",
+      "category": "web",
+      "description": "Campus and hostel management platform with separate portals for administrators, wardens, mess managers and students. Includes a RAG assistant for the campus rulebook, power billing, QR visitor passes with a SHA-256 hash-chained gate ledger, and AWS integrations that fall back to a local mode.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "FastAPI",
+        "sentence-transformers",
+        "Groq",
+        "DynamoDB",
+        "S3",
+        "Amazon Polly"
+      ],
+      "image": "/projects/demeure_campus.jpg",
+      "featured": true,
+      "links": {
+        "demo": "https://www.figma.com/design/S0tmUfP9rU54l6yEuYej26/Demeure?node-id=150-41&t=O9Kh5EGQ4DML6nZt-1",
+        "github": "https://github.com/Prateeeek7/DemeureAI"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Veda-AI",
+      "category": "web",
+      "description": "A digital library and guide for sacred texts, covering the Bhagavad Gita, Valmiki Ramayana, Mahabharata and Ramcharitmanas. Retrieves verses with FAISS, streams an English translation and explanation from an LLM, and reads it aloud with neural text-to-speech.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Flask",
+        "FAISS",
+        "Groq",
+        "edge-tts"
+      ],
+      "image": "/projects/veda_ai.png",
+      "featured": true,
+      "links": {
+        "demo": "https://veda-ai-pink.vercel.app",
+        "github": "https://github.com/Prateeeek7/Veda-AI"
+      }
+    },
+    {
+      "id": 34,
+      "title": "Textura",
+      "category": "web",
+      "description": "Rebuilds a photo as animated ASCII art and exports it as PNG, GIF, animated PNG or video. Runs entirely in the browser with no dependencies: photos are never uploaded, and the GIF and APNG encoders are written from scratch.",
+      "technologies": [
+        "JavaScript",
+        "Canvas",
+        "HTML",
+        "CSS"
+      ],
+      "image": "/projects/textura.jpg",
+      "featured": false,
+      "links": {
+        "github": "https://github.com/Prateeeek7/Ascii_me"
+      }
+    },
+    {
+      "id": 35,
+      "title": "NILM - DC Load Monitoring",
+      "category": "iot",
+      "description": "Identifies which DC loads (fan, motor, bulb) are running from a single current sensor. An ESP32 with an INA219 streams over MQTT to InfluxDB, a Random Forest classifies the loads, and a React dashboard shows them live. Built at the ANRF Green Energy Hackathon at VIT, January 2026.",
+      "technologies": [
+        "ESP32",
+        "INA219",
+        "MQTT",
+        "InfluxDB",
+        "FastAPI",
+        "scikit-learn",
+        "React",
+        "Docker"
+      ],
+      "image": "/projects/nilm.jpg",
+      "featured": false,
+      "links": {
+        "github": "https://github.com/Prateeeek7/NILM"
+      }
+    },
+    {
+      "id": 36,
+      "title": "ASPRE - Aadhaar Stress Propagation Engine",
+      "category": "ai-ml",
+      "description": "Models Aadhaar infrastructure as a temporal graph and uses graph neural networks to predict how stress spreads between centres. Simulates cascading failures and tests interventions such as mobile units and extended hours on an interactive map. Built for the UIDAI hackathon.",
+      "technologies": [
+        "Python",
+        "Graph Neural Networks",
+        "FastAPI",
+        "React",
+        "TypeScript"
+      ],
+      "image": "/projects/uidai_aspre.jpg",
+      "featured": false,
+      "links": {
+        "github": "https://github.com/Prateeeek7/UIDAI-ASPRE"
+      }
+    },
+    {
+      "id": 37,
+      "title": "PCB Designer",
+      "category": "web",
+      "description": "Browser-based PCB layout editor with a component library, snap-to-grid trace routing, vias and measurement tools. Exports designs as SVG, PNG, JSON and Gerber.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "HTML5 Canvas"
+      ],
+      "image": "/projects/pcb_designer.jpg",
+      "featured": false,
+      "links": {
+        "github": "https://github.com/Prateeeek7/PCB-Designer"
+      }
+    },
     {
       "id": 1,
       "title": "World of Cell",
@@ -467,23 +791,6 @@
       }
     },
     {
-      "id": 16,
-      "title": "MED-Estation",
-      "category": "web",
-      "description": "Medical station platform with backend API, database layer, and Docker deployment. Python-based backend for healthcare data and workflows.",
-      "technologies": [
-        "Python",
-        "Docker",
-        "Backend",
-        "Database"
-      ],
-      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=800&q=80&fit=crop&auto=format",
-      "featured": false,
-      "links": {
-        "github": "https://github.com/Prateeeek7/MED-Estation"
-      }
-    },
-    {
       "id": 17,
       "title": "HF Digital Twin Platform (Human-Digital-Twinning)",
       "category": "ai-ml",
@@ -529,95 +836,40 @@
       }
     },
     {
-      "id": 19,
-      "title": "Veda-AI",
-      "category": "web",
-      "description": "Veda AI is a \"Cosmic Guidance Portal\"\u2014a fully decoupled, futuristic web application that acts as an interactive digital ashram. It houses a massive, highly structured sacred text library containing the Bhagavad Gita and other texts, integrated with a conversational guidance engine.",
+      "id": 20,
+      "title": "Astraeus",
+      "category": "ai-ml",
+      "description": "Satellite intelligence platform for India. Lets you query places in natural language and compare changes between two dates on an interactive map, backed by a FastAPI and PostGIS service.",
       "technologies": [
         "React",
         "TypeScript",
-        "Tailwind CSS",
-        "Framer Motion",
-        "Google Gemini API"
+        "MapLibre GL",
+        "FastAPI",
+        "PostgreSQL",
+        "PostGIS",
+        "Groq",
+        "Plotly"
       ],
-      "image": "/projects/veda_ai.png",
-      "featured": true,
-      "links": {
-        "demo": "https://veda-ai-pink.vercel.app",
-        "github": "https://github.com/Prateeeek7/Veda-AI"
-      }
-    },
-    {
-      "id": 20,
-      "title": "Astraeus",
-      "category": "iot",
-      "description": "A high-performance aerospace trajectory calculation and flight physics simulation environment, enabling real-time telemetry logging, path modeling, and thrust calculations.",
-      "technologies": [
-        "Python",
-        "NumPy",
-        "SciPy",
-        "Matplotlib",
-        "C++"
-      ],
-      "image": "/projects/astraeus.png",
+      "image": "/projects/astraeus_map.jpg",
       "featured": false,
       "links": {
         "github": "https://github.com/Prateeeek7/ASTRAEUS"
       }
     },
     {
-      "id": 21,
-      "title": "Demeure AI",
-      "category": "web",
-      "description": "A smart real estate recommendation and virtual property assistant, built for WebForge 2026. Features include AI-assisted property evaluation, visual search matchers, and predictive spatial market valuation grids.",
-      "technologies": [
-        "Next.js",
-        "React",
-        "Tailwind CSS",
-        "Convex",
-        "Google Gemini",
-        "Figma"
-      ],
-      "image": "/projects/demeure_ai.png",
-      "featured": true,
-      "links": {
-        "demo": "https://www.figma.com/design/S0tmUfP9rU54l6yEuYej26/Demeure?node-id=150-41&t=O9Kh5EGQ4DML6nZt-1",
-        "github": "https://github.com/Prateeeek7/DemeureAI"
-      }
-    },
-    {
-      "id": 22,
-      "title": "XAI - Trust Lab",
-      "category": "ai-ml",
-      "description": "Explainable AI (XAI) intrusion detection framework, executing a composite trust scoring system for fair, transparent, and uncertainty-aware threat assessment in networked systems.",
-      "technologies": [
-        "Python",
-        "PyTorch",
-        "Scikit-learn",
-        "SHAP",
-        "LIME",
-        "FastAPI",
-        "Streamlit"
-      ],
-      "image": "/projects/xai_trust_lab.png",
-      "featured": true,
-      "links": {
-        "github": "https://github.com/Prateeeek7/XAI-TrustLab"
-      }
-    },
-    {
       "id": 23,
       "title": "upLIFT",
       "category": "web",
-      "description": "HackWise 2.0 is a premium AI-driven platform designed to de-risk startup ideas for founders and investors by leveraging large language models and historical startup datasets for business validation.",
+      "description": "AI startup validation engine built for the HackWise 2.0 hackathon. Scores an idea on feasibility, innovation and risk, matches it against historical startups, and exports a PDF report.",
       "technologies": [
-        "React",
+        "Next.js",
+        "Tailwind CSS",
         "Node.js",
         "Express",
-        "MongoDB",
-        "Python",
-        "LangChain",
-        "Google Gemini API"
+        "FastAPI",
+        "Groq",
+        "Supabase",
+        "Plotly"
       ],
       "image": "/projects/uplift_hackwise.png",
       "featured": false,
@@ -668,29 +920,40 @@
       "startDate": "June 2026 - Present",
       "endDate": null,
       "current": true,
-      "description": "Founded MMEW3, leading a team of 6 other design-engineers to architect and deliver custom web apps, brand systems, and high-conversion SEO structures.",
+      "description": "Founded and lead a 6-member web studio that designs, builds and deploys websites for business clients. I own client consultations, requirements, solution architecture and end-to-end delivery.",
       "technologies": [
+        "HTML/CSS",
+        "JavaScript",
         "Vite",
-        "React",
-        "TypeScript",
-        "UI/UX Design",
-        "SEO"
+        "GSAP",
+        "SEO",
+        "Vercel"
       ],
       "url": "https://www.mmew3.xyz"
     },
     {
-      "company": "Jurident",
-      "position": "UI/UX Designer Intern",
-      "startDate": "April'25 - June'25",
+      "company": "LoqMart (OPC) Pvt Ltd",
+      "position": "Web Development Intern",
+      "startDate": "May 2026 - July 2026",
       "endDate": null,
-      "current": true,
-      "description": "Design user interfaces and experiences for web and mobile applications. Create wireframes, prototypes, and high-fidelity designs. Conduct user research and usability testing. Collaborate with development teams to ensure design implementation.",
+      "current": false,
+      "description": "Built and shipped the company's Android application for the LoqMart marketplace. Contributed to the marketplace web platform and provided technical support within the Stootap team.",
+      "technologies": [
+        "Android",
+        "Web Development"
+      ]
+    },
+    {
+      "company": "Jurident (VIT Incubated)",
+      "position": "UI/UX Intern",
+      "startDate": "March 2025 - May 2025",
+      "endDate": null,
+      "current": false,
+      "description": "Designed the user interface of a healthcare application in Figma for managing patient health records.",
       "technologies": [
         "Figma",
-        "Adobe XD",
-        "Sketch",
-        "Prototyping",
-        "User Research"
+        "UI/UX Design",
+        "Healthcare"
       ]
     },
     {
@@ -712,12 +975,12 @@
   "education": [
     {
       "institution": "Vellore Institute of Technology",
-      "degree": "Bachelor of technology",
+      "degree": "Bachelor of Technology",
       "field": "Electronics and Communication Engineering",
       "startYear": "2024",
       "endYear": "2028",
-      "gpa": "9.2",
-      "current": false
+      "gpa": "9.02",
+      "current": true
     }
   ],
   "social": {
@@ -725,5 +988,27 @@
     "github": "https://github.com/Prateeeek7",
     "twitter": "https://x.com/PratikK54196490",
     "dribbble": "https://dribbble.com/johndoe"
-  }
+  },
+  "certifications": [
+    {
+      "title": "First Prize, AxioML Hackathon 2026",
+      "issuer": "Pratyusha Engineering College · MED-Estation",
+      "year": "2026",
+      "kind": "award"
+    },
+    {
+      "title": "AI Biomedical Applications Workshop",
+      "issuer": "IBM",
+      "year": "2026",
+      "kind": "certification",
+      "url": "https://courses.ibmcep.cognitiveclass.ai/certificates/f7edf244a3a84c1ab327c14a960baa92"
+    },
+    {
+      "title": "Generative AI Tool",
+      "issuer": "Udemy",
+      "year": "2026",
+      "kind": "certification",
+      "url": "https://ude.my/UC-bde10ff5-eebd-46d9-a57b-dfbffe76a21f"
+    }
+  ]
 }

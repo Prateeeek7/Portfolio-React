@@ -42,7 +42,7 @@ export const ImpactGraph = () => {
       glowColor: 'rgba(255, 42, 109, 0.4)',
       nodes: [
         { id: 'mm1', label: 'FOUNDER & LEAD DEV', value: 'MMEW3 (mmew3.xyz)', description: 'Founder and Lead Developer of Make me world wide web studio (www.mmew3.xyz), designing custom apps and brand architectures.', x: 650, y: 350 },
-        { id: 'mm2', label: 'STUDIO ENGINEERS', value: '6 Team Members', description: 'Coordinated and led a design-engineering team of 6 at MMEW3 delivering bespoke client platforms.', x: 800, y: 380 },
+        { id: 'mm2', label: 'STUDIO ENGINEERS', value: '6-Member Studio', description: 'Founded and lead a 6-member studio that designs, builds and deploys websites for business clients.', x: 800, y: 380 },
         { id: 'mm3', label: 'DELIVERED SERVICES', value: 'Web, SEO & Brands', description: 'Building high-conversion SEO structures, custom applications, and digital presences at www.mmew3.xyz.', x: 500, y: 380 },
         { id: 'mm4', label: 'CONVERSION METRICS', value: '100% SEO Growth', description: 'Engineered search-engine ranking structures that accelerated client conversions at www.mmew3.xyz.', x: 620, y: 180 },
         { id: 'mm5', label: 'UI/UX DESIGN', value: 'Aesthetic UX', description: 'Crafting high-fidelity mockups, glassmorphic themes, and responsive design systems with standard-setting visuals.', x: 480, y: 250 },
@@ -66,10 +66,10 @@ export const ImpactGraph = () => {
       color: '#2979FF', // Neon Blue
       glowColor: 'rgba(41, 121, 255, 0.4)',
       nodes: [
-        { id: 'ai1', label: 'DEEP LEARNING', value: 'Keras & TensorFlow', description: 'Trained and optimized convolutional neural networks (CNNs) for real-time computer vision models.', x: 1140, y: 80 },
-        { id: 'ai2', label: 'IMAGE SEGMENTATION', value: 'U-Net & Mask R-CNN', description: 'Developed custom deep learning architectures for dense pixel-level image masking.', x: 1020, y: 150 },
-        { id: 'ai3', label: 'MODEL DEPLOYMENT', value: 'PyTorch & ONNX', description: 'Compiled deep vision models for low-latency edge deployment and video stream processing.', x: 1220, y: 180 },
-        { id: 'ai4', label: 'REAL-TIME TRACKING', value: 'YOLOv8 & OpenCV', description: 'Engineered high-frequency object detection, tracking, and spatial coordinate mapping pipelines.', x: 1100, y: 260 },
+        { id: 'ai1', label: 'DEEP LEARNING', value: 'PyTorch & GNNs', description: 'Trained a relational graph neural network (R-GCN) for nutrition prediction in Zephyra.', x: 1140, y: 80 },
+        { id: 'ai2', label: 'EXPLAINABLE AI', value: 'SHAP & MAPIE', description: 'Scored intrusion detection models on 7 trust dimensions in XAI Trust Lab.', x: 1020, y: 150 },
+        { id: 'ai3', label: 'MODEL DEPLOYMENT', value: '7 KB on ESP32', description: 'Exported a PyTorch model to run on the microcontroller in PhyAuth-RF.', x: 1220, y: 180 },
+        { id: 'ai4', label: 'LLM & RETRIEVAL', value: 'RAG & pgvector', description: 'Extracts findings from up to 25 papers per topic and checks each against its source quote in Ereuna.', x: 1100, y: 260 },
       ],
     },
     {
@@ -91,7 +91,7 @@ export const ImpactGraph = () => {
         { id: 'ds1', label: 'UX FRAMEWORKS', value: 'Figma UI/UX', description: 'Authored interactive wireframes and prototype mockups.', x: 160, y: 480 },
         { id: 'ds2', label: 'CSI SOCIETY', value: 'Senior Member', description: 'Led CSI design domain, mentoring 20+ junior core team members.', x: 300, y: 620 },
         { id: 'ds3', label: 'MOCKUPS', value: '4 Published Apps', description: 'Swastify, PrepMate, Moodify, and CaSScade 2025 figma prototypes.', x: 60, y: 580 },
-        { id: 'ds4', label: 'EXPERIENCE', value: 'Jurident Intern', description: 'Spearheaded mobile layouts and interface user research sprints.', x: 260, y: 490 },
+        { id: 'ds4', label: 'EXPERIENCE', value: 'Jurident Intern', description: 'Designed a healthcare app interface in Figma for managing patient health records.', x: 260, y: 490 },
       ],
     },
     {
@@ -99,9 +99,9 @@ export const ImpactGraph = () => {
       color: '#00E676', // Neon Green
       glowColor: 'rgba(0, 230, 118, 0.4)',
       nodes: [
-        { id: 'ac1', label: 'ACADEMICS', value: '9.2 GPA', description: 'Vellore Institute of Technology academic rank telemetry.', x: 780, y: 560 },
+        { id: 'ac1', label: 'ACADEMICS', value: '9.02 CGPA', description: 'Cumulative GPA out of 10 at Vellore Institute of Technology.', x: 780, y: 560 },
         { id: 'ac2', label: 'DEGREE CORE', value: 'ECE VIT', description: 'Electronics and Communication Engineering theory and circuit models.', x: 920, y: 640 },
-        { id: 'ac3', label: 'HACKATHONS', value: 'Samsung PRISM', description: 'Developed GenAI multi-agent travel planner, nominated for excellence.', x: 620, y: 620 },
+        { id: 'ac3', label: 'HACKATHONS', value: '1st Prize, AxioML', description: 'Won First Prize at AxioML Hackathon 2026 with MED-Estation, a pharmacy intelligence platform.', x: 620, y: 620 },
       ],
     },
   ];
