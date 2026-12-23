@@ -45,14 +45,6 @@ export interface Education {
   current: boolean;
 }
 
-export interface Certification {
-  title: string;
-  issuer: string;
-  year: string;
-  kind: 'award' | 'certification';
-  url?: string;
-}
-
 export interface Personal {
   name: string;
   title: string;
@@ -75,7 +67,6 @@ export interface PortfolioData {
   projects: Project[];
   experience: Experience[];
   education: Education[];
-  certifications: Certification[];
   social: Social;
 }
 

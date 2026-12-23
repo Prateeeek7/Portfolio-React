@@ -988,27 +988,5 @@
     "github": "https://github.com/Prateeeek7",
     "twitter": "https://x.com/PratikK54196490",
     "dribbble": "https://dribbble.com/johndoe"
-  },
-  "certifications": [
-    {
-      "title": "First Prize, AxioML Hackathon 2026",
-      "issuer": "Pratyusha Engineering College · MED-Estation",
-      "year": "2026",
-      "kind": "award"
-    },
-    {
-      "title": "AI Biomedical Applications Workshop",
-      "issuer": "IBM",
-      "year": "2026",
-      "kind": "certification",
-      "url": "https://courses.ibmcep.cognitiveclass.ai/certificates/f7edf244a3a84c1ab327c14a960baa92"
-    },
-    {
-      "title": "Generative AI Tool",
-      "issuer": "Udemy",
-      "year": "2026",
-      "kind": "certification",
-      "url": "https://ude.my/UC-bde10ff5-eebd-46d9-a57b-dfbffe76a21f"
-    }
-  ]
+  }
 }

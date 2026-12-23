@@ -75,7 +75,6 @@ function App() {
           personal={data.personal} 
           experience={data.experience} 
           education={data.education} 
-          certifications={data.certifications}
           projects={data.projects} 
         />
         

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import type { Personal, Experience, Education, Certification, Project } from '../types';
+import type { Personal, Experience, Education, Project } from '../types';
 import { Timeline } from './Timeline';
 import { getProjectImage } from '../utils/images';
 
@@ -7,11 +7,10 @@ interface AboutProps {
   personal: Personal;
   experience: Experience[];
   education: Education[];
-  certifications?: Certification[];
   projects?: Project[];
 }
 
-const About = ({ personal, experience, education, certifications = [], projects = [] }: AboutProps) => {
+const About = ({ personal, experience, education, projects = [] }: AboutProps) => {
   const featuredProjects = projects.filter(p => p.featured).slice(0, 4);
 
   const timelineData = [
@@ -191,40 +190,6 @@ const About = ({ personal, experience, education, certifications = [], projects 
             <Timeline data={timelineData} />
           </div>
         </div>
-
-        {/* Awards and certifications */}
-        {certifications.length > 0 && (
-          <div className="pt-12 border-t border-zinc-900">
-            <h3 className="text-2xl sm:text-4xl font-serif-display font-extrabold text-white text-center mb-10 tracking-tight">
-              Awards & certifications.
-            </h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
-              {certifications.map((cert) => (
-                <div
-                  key={cert.title}
-                  className="p-5 bg-zinc-950 border border-zinc-800/80 rounded-lg hover:border-zinc-700 transition-all flex flex-col gap-2 select-none"
-                >
-                  <span className="text-[9px] font-tech text-cyan-400 tracking-widest uppercase">
-                    {cert.kind} · {cert.year}
-                  </span>
-                  <h4 className="text-xs sm:text-sm font-tech font-bold text-white">{cert.title}</h4>
-                  <p className="text-[10px] sm:text-xs font-tech text-zinc-400">{cert.issuer}</p>
-                  {cert.url && (
-                    <a
-                      href={cert.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Verify ${cert.title}`}
-                      className="mt-auto pt-2 text-[10px] font-tech text-blue-500 hover:text-blue-400 hover:underline pointer-events-auto"
-                    >
-                      VERIFY ↗
-                    </a>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
       </div>
     </section>
   );
